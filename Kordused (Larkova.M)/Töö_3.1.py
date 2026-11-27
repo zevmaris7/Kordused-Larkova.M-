@@ -1,15 +1,30 @@
+while True:
+    print("Tee valik: ")
+    print("1. Sisestatakse 15 arvu.")
+    print("2. K√ºsi kasutajalt arv A")
+    print("3. Sisestatakse 8 arvu")
+    print("4. Koosta programm")
+    print("5. Koosta programm")
+    print("5. Koosta programm")
+    print("6. Klaviatuurilt sisestatakse N arvu")
+    print("0. V√§lju")
+    valik = input("Vali tegevus: ")
+    if valik == "6":
+        break
+    elif valik == "0":
+
 # 1
 # Sisestatakse 15 arvu.
-# M‰‰rata, mitu neist on t‰isarvud.
+# M√§√§rata, mitu neist on t√§isarvud.
 for i in range(15):
     try:    
         arv=float(input(f"{i+1}. arv: "))
         if arv.is_integer():
-            print(f"{arv} on t‰isarv. ")
+            print(f"{arv} on t√§isarv. ")
         else:
-            print(f"{arv} ei ole t‰isarv. ")
+            print(f"{arv} ei ole t√§isarv. ")
     except ValueError:
-        print("Palun sisestage arv. ")
+            print("Palun sisestage arv. ")
 
 #while kasutades
 i = 0
@@ -17,9 +32,9 @@ while i < 15:
     try:    
         arv=float(input(f"{i+1}. arv: "))
         if arv.is_integer():
-            print(f"{arv} on t‰isarv. ")
+            print(f"{arv} on t√§isarv. ")
         else:
-            print(f"{arv} ei ole t‰isarv. ")
+            print(f"{arv} ei ole t√§isarv. ")
     except ValueError:
         print("Palun sisestage arv. ")
     i += 1
@@ -30,17 +45,18 @@ while True:
     try:
         arv=float(input(f"{i+1}. arv: "))
         if arv.is_integer():
-            print(f"{arv} on t‰isarv. ")
+            print(f"{arv} on t√§isarv. ")
         else:
-            print(f"{arv} ei ole t‰isarv. ")
-        i += 1 #arvu lugemine, ainult siis kui sisestus on ıige
+            print(f"{arv} ei ole t√§isarv. ")
+        i += 1 #arvu lugemine, ainult siis kui sisestus on √µige
         if i==15:
             break
     except ValueError:
         print("Palun sisestage arv. ")
+elif valik == "2":
 
 # 2
-# K¸si kasutajalt arv A ja leia kıigi naturaalarvude summa vahemikus 1 kuni A.
+# K√ºsi kasutajalt arv A ja leia k√µigi naturaalarvude summa vahemikus 1 kuni A.
 # for kasutades
 try:
     A = int(input("Sisesta arv A: "))
@@ -49,7 +65,8 @@ try:
         summa += i
     print(f"Summa vahemikus 1 kuni {A} on {summa}. ")
 except ValueError:
-    print("Palun sisestage t‰isarv. ")
+    print("Palun sisestage t√§isarv. ")
+elif valik == "3":
 
 # 3
 # Sisestatakse 8 arvu.
@@ -63,9 +80,10 @@ for i in range (8):
     except ValueError:
         print("Palun sisestage arv. ")
 print(f"Positiivsete arvude korrutis on {korrutis}. ")
+elif valik == "4":
 
 # 4
-# Koosta programm, mis v‰ljastab ekraanile arvude ruudud vahemikus 10 kuni 20.
+# Koosta programm, mis v√§ljastab ekraanile arvude ruudud vahemikus 10 kuni 20.
 # 10^2, 11^2, 12^2, _, 20^2
 #for
 for i in range(10, 21):
@@ -75,11 +93,11 @@ i = 10
 while i <= 20:
     print(f"{i}^2 = {i**2}")
     i += 1
-
+elif valik == "5":
 # 5
 # Koosta programm, mis arvutab ainult negatiivsete arvude summa N sisestatud arvu seast.
-# N v‰‰rtus sisestatakse klaviatuurilt.
-# ıpilased kirjutavad ise
+# N v√§√§rtus sisestatakse klaviatuurilt.
+# √µpilased kirjutavad ise
 try:
     N = int(input("Sisesta arvude hulk N: "))
     negatiivsed = 0
@@ -100,5 +118,32 @@ try:
     print(f"positiivsed arvude arv: {positiivsed}")
     print(f"nullid arv: {nullid}")
 except ValueError:
-    print("Palun sisestage t‰isarv. ")
-
+    print("Palun sisestage t√§isarv. ")
+elif valik == "6":
+#6Klaviatuurilt sisestatakse N arvu.
+#Koosta programm, mis m√§√§rab sisestatud arvude seast:
+#positiivsete arvude arvu,
+#nullide arvu.
+#(N v√§√§rtus sisestatakse klaviatuurilt.)
+try:
+    N = int(input("Sisesta arvude kogus N: "))
+    negatiivseid = 0
+    positiivseid = 0
+    nullid = 0
+    for i in range(N):
+        try:
+            arv = float(input(f"{i+1}. arv: "))
+            if arv < 0:
+                 negatiivseid += 1
+            elif arv > 0:
+                 positiivseid += 1
+            else:
+                 nulle += 1
+        except ValueError:
+            print(f"Negatiivseid arve: {negatiivseid}")
+            print(f"Positiivseid arve: {positiivseid}")
+            print(f"Nullide arv: {nullid}")
+except ValueError:
+    print("Palun  sisastage t√§isarv.")
+else:
+    print("Vale valik!")
