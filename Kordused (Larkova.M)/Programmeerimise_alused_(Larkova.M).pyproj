@@ -5,7 +5,7 @@
     <ProjectGuid>d6edb380-dc16-46d6-8d80-f3c1a1f4c7fe</ProjectGuid>
     <ProjectHome>
     </ProjectHome>
-    <StartupFile>Teema_3_valikud.py</StartupFile>
+    <StartupFile>Minu_Oma_Moodul.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -22,6 +22,12 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Minu_Oma_Moodul.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Teema_5_Funktsioonid.py">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="Töö_3.1.py">
       <SubType>Code</SubType>
     </Compile>
