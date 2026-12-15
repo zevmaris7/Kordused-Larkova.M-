@@ -5,7 +5,7 @@
     <ProjectGuid>d6edb380-dc16-46d6-8d80-f3c1a1f4c7fe</ProjectGuid>
     <ProjectHome>
     </ProjectHome>
-    <StartupFile>Minu_Oma_Moodul.py</StartupFile>
+    <StartupFile>Töö_5.1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -32,6 +32,9 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Teema_3_valikud.py" />
+    <Compile Include="Töö_5.1.py">
+      <SubType>Code</SubType>
+    </Compile>
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
